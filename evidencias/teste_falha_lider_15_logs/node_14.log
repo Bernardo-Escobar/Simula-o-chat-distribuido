@@ -1,0 +1,38 @@
+[01:02:53] [NÓ 14] Escutando em 127.0.0.1:5014
+[01:02:54] [NÓ 14] Inicializado. Líder esperado=15. Vetor=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | nós=15
+[01:02:55] [NÓ 14] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:55] [NÓ 14] DELIVER G001 autor=5: Mensagem automática do nó 5
+[01:02:55] [NÓ 14] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:02:55] [NÓ 14] DELIVER G003 autor=10: Mensagem automática do nó 10
+[01:02:55] [NÓ 14] DELIVER G004 autor=1: Mensagem automática do nó 1
+[01:02:55] [NÓ 14] DELIVER G005 autor=4: Mensagem automática do nó 4
+[01:02:55] [NÓ 14] DELIVER G006 autor=8: Mensagem automática do nó 8
+[01:02:55] [NÓ 14] DELIVER G007 autor=7: Mensagem automática do nó 7
+[01:02:56] [NÓ 14] GRUPO -> sequenciador 15: Mensagem automática do nó 14 | V=[6, 1, 0, 7, 1, 0, 10, 8, 0, 1, 0, 0, 0, 11, 17]
+[01:02:56] [NÓ 14] DELIVER G008 autor=14: Mensagem automática do nó 14
+[01:02:56] [NÓ 14] DELIVER G009 autor=3: Mensagem automática do nó 3
+[01:02:56] [NÓ 14] DELIVER G010 autor=15: Mensagem automática do nó 15
+[01:02:57] [NÓ 14] DELIVER G011 autor=9: Mensagem automática do nó 9
+[01:02:57] [NÓ 14] DELIVER G012 autor=11: Mensagem automática do nó 11
+[01:02:57] [NÓ 14] DELIVER G013 autor=6: Mensagem automática do nó 6
+[01:02:57] [NÓ 14] DELIVER G014 autor=12: Mensagem automática do nó 12
+[01:02:57] [NÓ 14] DELIVER G015 autor=13: Mensagem automática do nó 13
+[01:03:00] [NÓ 14] BULLY: OK -> nó 11; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 13; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: ELEIÇÃO -> IDs maiores [15]
+[01:03:00] [NÓ 14] BULLY: OK -> nó 12; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 7; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 4; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 3; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 10; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 6; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 5; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 8; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 2; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 9; iniciando minha eleição.
+[01:03:00] [NÓ 14] BULLY: nó 14 venceu a eleição (nenhum ID maior respondeu); sincronizando sequência antes de assumir requisições.
+[01:03:00] [NÓ 14] BULLY: OK -> nó 1; iniciando minha eleição.
+[01:03:00] [NÓ 14] SEQUENCIADOR sincronizado. Próxima sequência será G016.
+[01:03:00] [NÓ 14] BULLY: nó 14 tornou-se COORDENADOR (nenhum ID maior respondeu).
+[01:03:00] [NÓ 14] SEQUENCIADOR atribuiu G016 à mensagem de nó 1: Mensagem após possível reeleição
+[01:03:00] [NÓ 14] DELIVER G016 autor=1: Mensagem após possível reeleição

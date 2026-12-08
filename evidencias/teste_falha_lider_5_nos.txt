@@ -1,0 +1,11 @@
+Iniciando 5 processos independentes...
+Mensagens iniciais confirmadas em todos os nós. Simulando falha do líder nó 5...
+G006 pós-reeleição entregue por todos; observando estabilidade do novo líder 4 por 4.2s...
+
+Resumo das filas de ordem global:
+  nó 1: [1, 2, 3, 4, 5, 6]
+  nó 2: [1, 2, 3, 4, 5, 6]
+  nó 3: [1, 2, 3, 4, 5, 6]
+  nó 4: [1, 2, 3, 4, 5, 6]
+RESULTADO: OK - ordem global idêntica; líder 5 caiu; Bully elegeu 4; G006 foi entregue após a reeleição; heartbeat permaneceu estável.
+Validação concluída por condição: reeleição para nó 4, mensagem pós-failover entregue e heartbeat permaneceu estável.

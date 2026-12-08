@@ -1,0 +1,37 @@
+[01:02:54] [NÓ 15] Escutando em 127.0.0.1:5015
+[01:02:54] [NÓ 15] Inicializado. Líder esperado=15. Vetor=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | nós=15
+[01:02:54] [NÓ 15] SEQUENCIADOR ainda sincronizando; aguardando antes de ordenar GROUP_REQUEST.
+[01:02:54] [NÓ 15] SEQUENCIADOR ainda sincronizando; aguardando antes de ordenar GROUP_REQUEST.
+[01:02:55] [NÓ 15] SEQUENCIADOR ainda sincronizando; aguardando antes de ordenar GROUP_REQUEST.
+[01:02:55] [NÓ 15] BULLY: nó 15 é o coordenador inicial (maior ID ativo no startup); contador global inicia em G000.
+[01:02:55] [NÓ 15] BULLY: nó 15 tornou-se COORDENADOR (maior ID ativo no startup).
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G001 à mensagem de nó 5: Mensagem automática do nó 5
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G002 à mensagem de nó 2: Mensagem automática do nó 2
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G003 à mensagem de nó 10: Mensagem automática do nó 10
+[01:02:55] [NÓ 15] DELIVER G001 autor=5: Mensagem automática do nó 5
+[01:02:55] [NÓ 15] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:02:55] [NÓ 15] DELIVER G003 autor=10: Mensagem automática do nó 10
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G004 à mensagem de nó 1: Mensagem automática do nó 1
+[01:02:55] [NÓ 15] DELIVER G004 autor=1: Mensagem automática do nó 1
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G005 à mensagem de nó 4: Mensagem automática do nó 4
+[01:02:55] [NÓ 15] DELIVER G005 autor=4: Mensagem automática do nó 4
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G006 à mensagem de nó 8: Mensagem automática do nó 8
+[01:02:55] [NÓ 15] DELIVER G006 autor=8: Mensagem automática do nó 8
+[01:02:55] [NÓ 15] SEQUENCIADOR atribuiu G007 à mensagem de nó 7: Mensagem automática do nó 7
+[01:02:55] [NÓ 15] DELIVER G007 autor=7: Mensagem automática do nó 7
+[01:02:56] [NÓ 15] SEQUENCIADOR atribuiu G008 à mensagem de nó 14: Mensagem automática do nó 14
+[01:02:56] [NÓ 15] DELIVER G008 autor=14: Mensagem automática do nó 14
+[01:02:56] [NÓ 15] SEQUENCIADOR atribuiu G009 à mensagem de nó 3: Mensagem automática do nó 3
+[01:02:56] [NÓ 15] DELIVER G009 autor=3: Mensagem automática do nó 3
+[01:02:56] [NÓ 15] SEQUENCIADOR atribuiu G010 à mensagem de nó 15: Mensagem automática do nó 15
+[01:02:56] [NÓ 15] DELIVER G010 autor=15: Mensagem automática do nó 15
+[01:02:57] [NÓ 15] SEQUENCIADOR atribuiu G011 à mensagem de nó 9: Mensagem automática do nó 9
+[01:02:57] [NÓ 15] DELIVER G011 autor=9: Mensagem automática do nó 9
+[01:02:57] [NÓ 15] SEQUENCIADOR atribuiu G012 à mensagem de nó 11: Mensagem automática do nó 11
+[01:02:57] [NÓ 15] DELIVER G012 autor=11: Mensagem automática do nó 11
+[01:02:57] [NÓ 15] SEQUENCIADOR atribuiu G013 à mensagem de nó 6: Mensagem automática do nó 6
+[01:02:57] [NÓ 15] DELIVER G013 autor=6: Mensagem automática do nó 6
+[01:02:57] [NÓ 15] SEQUENCIADOR atribuiu G014 à mensagem de nó 12: Mensagem automática do nó 12
+[01:02:57] [NÓ 15] DELIVER G014 autor=12: Mensagem automática do nó 12
+[01:02:57] [NÓ 15] SEQUENCIADOR atribuiu G015 à mensagem de nó 13: Mensagem automática do nó 13
+[01:02:57] [NÓ 15] DELIVER G015 autor=13: Mensagem automática do nó 13

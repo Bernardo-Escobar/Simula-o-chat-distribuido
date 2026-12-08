@@ -1,0 +1,1381 @@
+{
+  "snapshot_id": "S-1-1788310930-ffd228",
+  "initiator": 1,
+  "captured_at": "2026-09-02 01:02:10",
+  "nodes": {
+    "1": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 1,
+        "leader_id": 8,
+        "vector_clock": [
+          13,
+          8,
+          5,
+          6,
+          11,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 1",
+            "vetor": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "n": 2,
+            "tipo": "ENVIO_PRIVADO",
+            "detalhe": "para 2: Olá privado da demonstração",
+            "vetor": [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channels": {
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "2": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 2,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          13,
+          5,
+          6,
+          11,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "RECEBIMENTO_PRIVADO",
+            "detalhe": "de 1: Olá privado da demonstração",
+            "vetor": [
+              4,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "n": 2,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 2",
+            "vetor": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "3": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 3,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          12,
+          6,
+          11,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 3",
+            "vetor": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "4": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 4,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          5,
+          12,
+          11,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 4",
+            "vetor": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "5": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 5,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          5,
+          6,
+          12,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 5",
+            "vetor": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "6": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "6": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 6,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          5,
+          6,
+          11,
+          11,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": []
+      },
+      "markers_received": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "7": [],
+        "8": []
+      }
+    },
+    "7": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 7,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          5,
+          6,
+          11,
+          0,
+          12,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 7",
+            "vetor": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "8": []
+      }
+    },
+    "8": {
+      "snapshot_id": "S-1-1788310930-ffd228",
+      "initiator": 1,
+      "local_state": {
+        "node_id": 8,
+        "leader_id": 8,
+        "vector_clock": [
+          4,
+          8,
+          5,
+          6,
+          11,
+          0,
+          10,
+          18
+        ],
+        "next_global_seq": 8,
+        "highest_seen_global_seq": 7,
+        "pending_global_sequences": [],
+        "global_order": [
+          {
+            "seq": 1,
+            "author": 1,
+            "text": "Mensagem automática do nó 1",
+            "author_vector": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 2,
+            "author": 3,
+            "text": "Mensagem automática do nó 3",
+            "author_vector": [
+              3,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 3,
+            "author": 4,
+            "text": "Mensagem automática do nó 4",
+            "author_vector": [
+              3,
+              0,
+              5,
+              6,
+              0,
+              0,
+              0,
+              7
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 4,
+            "author": 2,
+            "text": "Mensagem automática do nó 2",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              9
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 5,
+            "author": 8,
+            "text": "Mensagem automática do nó 8",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 6,
+            "author": 7,
+            "text": "Mensagem automática do nó 7",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              10,
+              14
+            ],
+            "sequencer": 8
+          },
+          {
+            "seq": 7,
+            "author": 5,
+            "text": "Mensagem automática do nó 5",
+            "author_vector": [
+              4,
+              8,
+              5,
+              6,
+              11,
+              0,
+              10,
+              16
+            ],
+            "sequencer": 8
+          }
+        ],
+        "local_order": [
+          {
+            "n": 1,
+            "tipo": "ENVIO_GRUPO",
+            "detalhe": "Mensagem automática do nó 8",
+            "vetor": [
+              4,
+              8,
+              5,
+              6,
+              0,
+              0,
+              0,
+              13
+            ]
+          }
+        ]
+      },
+      "markers_received": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "channels": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": []
+      }
+    }
+  }
+}

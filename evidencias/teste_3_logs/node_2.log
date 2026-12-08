@@ -1,0 +1,11 @@
+[01:01:54] [NÓ 2] Escutando em 127.0.0.1:5002
+[01:01:54] [NÓ 2] Inicializado. Líder esperado=3. Vetor=[0, 0, 0] | nós=3
+[01:01:54] [NÓ 2] BULLY: COORDENADOR anunciado = nó 3.
+[01:01:56] [NÓ 2] PRIVADO <- nó 1: Olá privado da demonstração | V=[5, 4, 3]
+[01:01:56] [NÓ 2] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:01:56] [NÓ 2] GRUPO -> sequenciador 3: Mensagem automática do nó 2 | V=[5, 7, 6]
+[01:01:56] [NÓ 2] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:01:56] [NÓ 2] DELIVER G003 autor=3: Mensagem automática do nó 3
+[01:01:58] [NÓ 2] SNAPSHOT S-1-1788310918-c3ffc0: primeiro MARCADOR recebido de 1.
+[01:01:58] [NÓ 2] SNAPSHOT S-1-1788310918-c3ffc0: parte local concluída.
+[01:02:01] [NÓ 2] DELIVER G004 autor=1: Mensagem após possível reeleição

@@ -1,0 +1,35 @@
+[01:02:20] [NÓ 9] Escutando em 127.0.0.1:5009
+[01:02:20] [NÓ 9] Inicializado. Líder esperado=15. Vetor=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | nós=15
+[01:02:22] [NÓ 9] BULLY: OK -> nó 4; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: ELEIÇÃO -> IDs maiores [10, 11, 12, 13, 14, 15]
+[01:02:22] [NÓ 9] BULLY: OK -> nó 7; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 8; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 5; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 1; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 3; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 2; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK -> nó 6; iniciando minha eleição.
+[01:02:22] [NÓ 9] BULLY: OK recebido do nó 12.
+[01:02:22] [NÓ 9] BULLY: OK recebido do nó 15.
+[01:02:22] [NÓ 9] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:22] [NÓ 9] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:22] [NÓ 9] DELIVER G002 autor=4: Mensagem automática do nó 4
+[01:02:22] [NÓ 9] GRUPO -> sequenciador 15: Mensagem automática do nó 9 | V=[13, 13, 14, 15, 16, 13, 19, 20, 25, 0, 0, 22, 0, 0, 29]
+[01:02:22] [NÓ 9] DELIVER G003 autor=9: Mensagem automática do nó 9
+[01:02:23] [NÓ 9] DELIVER G004 autor=2: Mensagem automática do nó 2
+[01:02:23] [NÓ 9] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:23] [NÓ 9] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:23] [NÓ 9] DELIVER G005 autor=7: Mensagem automática do nó 7
+[01:02:24] [NÓ 9] DELIVER G006 autor=3: Mensagem automática do nó 3
+[01:02:24] [NÓ 9] DELIVER G007 autor=8: Mensagem automática do nó 8
+[01:02:24] [NÓ 9] DELIVER G008 autor=12: Mensagem automática do nó 12
+[01:02:24] [NÓ 9] SNAPSHOT S-1-1788310944-d000fe: primeiro MARCADOR recebido de 1.
+[01:02:24] [NÓ 9] SNAPSHOT S-1-1788310944-d000fe: parte local concluída.
+[01:02:25] [NÓ 9] DELIVER G009 autor=5: Mensagem automática do nó 5
+[01:02:25] [NÓ 9] DELIVER G010 autor=14: Mensagem automática do nó 14
+[01:02:25] [NÓ 9] DELIVER G011 autor=15: Mensagem automática do nó 15
+[01:02:25] [NÓ 9] DELIVER G012 autor=6: Mensagem automática do nó 6
+[01:02:25] [NÓ 9] DELIVER G013 autor=10: Mensagem automática do nó 10
+[01:02:25] [NÓ 9] DELIVER G014 autor=11: Mensagem automática do nó 11
+[01:02:25] [NÓ 9] DELIVER G015 autor=13: Mensagem automática do nó 13
+[01:02:27] [NÓ 9] DELIVER G016 autor=1: Mensagem após possível reeleição

@@ -1,0 +1,20 @@
+[01:01:54] [NÓ 1] Escutando em 127.0.0.1:5001
+[01:01:54] [NÓ 1] Inicializado. Líder esperado=3. Vetor=[0, 0, 0] | nós=3
+[01:01:54] [NÓ 1] BULLY: COORDENADOR anunciado = nó 3.
+[01:01:56] [NÓ 1] GRUPO -> sequenciador 3: Mensagem automática do nó 1 | V=[4, 0, 3]
+[01:01:56] [NÓ 1] PRIVADO -> nó 2: Olá privado da demonstração | V=[5, 0, 3]
+[01:01:56] [NÓ 1] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:01:56] [NÓ 1] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:01:56] [NÓ 1] DELIVER G003 autor=3: Mensagem automática do nó 3
+[01:01:58] [NÓ 1] SNAPSHOT S-1-1788310918-c3ffc0: estado local registrado; enviando MARCADORES.
+[01:01:58] [NÓ 1] SNAPSHOT S-1-1788310918-c3ffc0: parte local concluída.
+[01:01:58] [NÓ 1] SNAPSHOT GLOBAL S-1-1788310918-c3ffc0 concluído com 3 nós -> S-1-1788310918-c3ffc0.json
+[01:01:58] [NÓ 1] ==================================================================
+[01:01:58] [NÓ 1] SNAPSHOT GLOBAL - RESUMO | id=S-1-1788310918-c3ffc0
+[01:01:58] [NÓ 1]   Nó 1: líder=3 | V=[10, 7, 11] | entregues=3 | próxima=G004 | pendentes=[] | em trânsito=0
+[01:01:58] [NÓ 1]   Nó 2: líder=3 | V=[5, 10, 11] | entregues=3 | próxima=G004 | pendentes=[] | em trânsito=0
+[01:01:58] [NÓ 1]   Nó 3: líder=3 | V=[5, 7, 11] | entregues=3 | próxima=G004 | pendentes=[] | em trânsito=0
+[01:01:58] [NÓ 1]   Canais registrados=6 | mensagens em trânsito capturadas=0
+[01:01:58] [NÓ 1] ==================================================================
+[01:02:01] [NÓ 1] GRUPO -> sequenciador 3: Mensagem após possível reeleição | V=[17, 12, 16]
+[01:02:01] [NÓ 1] DELIVER G004 autor=1: Mensagem após possível reeleição

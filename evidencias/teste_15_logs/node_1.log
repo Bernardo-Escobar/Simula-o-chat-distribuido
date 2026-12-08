@@ -1,0 +1,59 @@
+[01:02:20] [NÓ 1] Escutando em 127.0.0.1:5001
+[01:02:20] [NÓ 1] Inicializado. Líder esperado=15. Vetor=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | nós=15
+[01:02:22] [NÓ 1] Sequenciador 15 não respondeu. Iniciando eleição e tentando novamente...
+[01:02:22] [NÓ 1] BULLY: ELEIÇÃO -> IDs maiores [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 3.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 4.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 8.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 9.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 2.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 7.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 6.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 5.
+[01:02:22] [NÓ 1] BULLY: OK recebido do nó 12.
+[01:02:22] [NÓ 1] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:22] [NÓ 1] GRUPO reenviado ao sequenciador 15: Mensagem automática do nó 1
+[01:02:22] [NÓ 1] PRIVADO -> nó 2: Olá privado da demonstração | V=[15, 13, 14, 15, 16, 13, 19, 20, 21, 0, 0, 22, 0, 0, 25]
+[01:02:22] [NÓ 1] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:22] [NÓ 1] DELIVER G002 autor=4: Mensagem automática do nó 4
+[01:02:22] [NÓ 1] DELIVER G003 autor=9: Mensagem automática do nó 9
+[01:02:23] [NÓ 1] BULLY: OK recebido do nó 14.
+[01:02:23] [NÓ 1] DELIVER G004 autor=2: Mensagem automática do nó 2
+[01:02:23] [NÓ 1] BULLY: OK recebido do nó 15.
+[01:02:23] [NÓ 1] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:23] [NÓ 1] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:23] [NÓ 1] DELIVER G005 autor=7: Mensagem automática do nó 7
+[01:02:24] [NÓ 1] DELIVER G006 autor=3: Mensagem automática do nó 3
+[01:02:24] [NÓ 1] DELIVER G007 autor=8: Mensagem automática do nó 8
+[01:02:24] [NÓ 1] DELIVER G008 autor=12: Mensagem automática do nó 12
+[01:02:24] [NÓ 1] SNAPSHOT S-1-1788310944-d000fe: estado local registrado; enviando MARCADORES.
+[01:02:24] [NÓ 1] SNAPSHOT S-1-1788310944-d000fe: parte local concluída.
+[01:02:24] [NÓ 1] SNAPSHOT GLOBAL S-1-1788310944-d000fe concluído com 15 nós -> S-1-1788310944-d000fe.json
+[01:02:24] [NÓ 1] ==================================================================
+[01:02:24] [NÓ 1] SNAPSHOT GLOBAL - RESUMO | id=S-1-1788310944-d000fe
+[01:02:24] [NÓ 1]   Nó 1: líder=15 | V=[34, 26, 32, 25, 25, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 2: líder=15 | V=[25, 35, 32, 25, 25, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 3: líder=15 | V=[25, 26, 35, 25, 25, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 4: líder=15 | V=[25, 26, 32, 34, 25, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 5: líder=15 | V=[25, 26, 32, 25, 34, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 6: líder=15 | V=[25, 26, 32, 25, 25, 33, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 7: líder=15 | V=[25, 26, 32, 25, 25, 24, 38, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 8: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 39, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 9: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 40, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 10: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 18, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 11: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 9, 15, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 12: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 9, 6, 41, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 13: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 9, 6, 40, 18, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 14: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 9, 6, 40, 8, 30, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Nó 15: líder=15 | V=[25, 26, 32, 25, 25, 24, 33, 37, 31, 9, 6, 40, 8, 20, 76] | entregues=8 | próxima=G009 | pendentes=[] | em trânsito=0
+[01:02:24] [NÓ 1]   Canais registrados=210 | mensagens em trânsito capturadas=0
+[01:02:24] [NÓ 1] ==================================================================
+[01:02:25] [NÓ 1] DELIVER G009 autor=5: Mensagem automática do nó 5
+[01:02:25] [NÓ 1] DELIVER G010 autor=14: Mensagem automática do nó 14
+[01:02:25] [NÓ 1] DELIVER G011 autor=15: Mensagem automática do nó 15
+[01:02:25] [NÓ 1] DELIVER G012 autor=6: Mensagem automática do nó 6
+[01:02:25] [NÓ 1] DELIVER G013 autor=10: Mensagem automática do nó 10
+[01:02:25] [NÓ 1] DELIVER G014 autor=11: Mensagem automática do nó 11
+[01:02:25] [NÓ 1] DELIVER G015 autor=13: Mensagem automática do nó 13
+[01:02:27] [NÓ 1] GRUPO -> sequenciador 15: Mensagem após possível reeleição | V=[60, 37, 37, 36, 37, 40, 40, 41, 42, 26, 24, 43, 28, 35, 95]
+[01:02:27] [NÓ 1] DELIVER G016 autor=1: Mensagem após possível reeleição

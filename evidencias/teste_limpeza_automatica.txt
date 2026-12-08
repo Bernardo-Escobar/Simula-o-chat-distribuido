@@ -1,0 +1,8 @@
+TESTE: limpeza automática de nós esquecidos
+
+Processo do nó 1 ativo antes de gerar nova configuração: True
+Limpeza automática: 1 nó(s) antigo(s) encerrado(s).
+Configuração criada: /mnt/data/trabalho_sd_v3/trabalho_sd_corrigido/nos.json (3 nós)
+Processo antigo ainda ativo depois da limpeza: False
+
+VALIDAÇÃO: OK - gerar_config.py encerrou o nó antigo antes de preparar o novo teste.

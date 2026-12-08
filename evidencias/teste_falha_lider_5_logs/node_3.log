@@ -1,0 +1,15 @@
+[01:02:34] [NÓ 3] Escutando em 127.0.0.1:5003
+[01:02:35] [NÓ 3] Inicializado. Líder esperado=5. Vetor=[0, 0, 0, 0, 0] | nós=5
+[01:02:35] [NÓ 3] BULLY: COORDENADOR anunciado = nó 5.
+[01:02:36] [NÓ 3] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:37] [NÓ 3] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:02:37] [NÓ 3] GRUPO -> sequenciador 5: Mensagem automática do nó 3 | V=[5, 6, 7, 0, 8]
+[01:02:37] [NÓ 3] DELIVER G003 autor=3: Mensagem automática do nó 3
+[01:02:37] [NÓ 3] DELIVER G004 autor=4: Mensagem automática do nó 4
+[01:02:37] [NÓ 3] DELIVER G005 autor=5: Mensagem automática do nó 5
+[01:02:40] [NÓ 3] BULLY: OK -> nó 1; iniciando minha eleição.
+[01:02:40] [NÓ 3] BULLY: ELEIÇÃO -> IDs maiores [4, 5]
+[01:02:40] [NÓ 3] BULLY: OK recebido do nó 4.
+[01:02:40] [NÓ 3] BULLY: OK -> nó 2; iniciando minha eleição.
+[01:02:40] [NÓ 3] BULLY: COORDENADOR anunciado = nó 4.
+[01:02:41] [NÓ 3] DELIVER G006 autor=1: Mensagem após possível reeleição

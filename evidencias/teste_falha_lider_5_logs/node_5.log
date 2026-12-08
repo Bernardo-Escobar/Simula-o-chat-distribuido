@@ -1,0 +1,14 @@
+[01:02:35] [NÓ 5] Escutando em 127.0.0.1:5005
+[01:02:35] [NÓ 5] Inicializado. Líder esperado=5. Vetor=[0, 0, 0, 0, 0] | nós=5
+[01:02:35] [NÓ 5] BULLY: nó 5 é o coordenador inicial (maior ID ativo no startup); contador global inicia em G000.
+[01:02:35] [NÓ 5] BULLY: nó 5 tornou-se COORDENADOR (maior ID ativo no startup).
+[01:02:36] [NÓ 5] SEQUENCIADOR atribuiu G001 à mensagem de nó 1: Mensagem automática do nó 1
+[01:02:36] [NÓ 5] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:37] [NÓ 5] SEQUENCIADOR atribuiu G002 à mensagem de nó 2: Mensagem automática do nó 2
+[01:02:37] [NÓ 5] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:02:37] [NÓ 5] SEQUENCIADOR atribuiu G003 à mensagem de nó 3: Mensagem automática do nó 3
+[01:02:37] [NÓ 5] DELIVER G003 autor=3: Mensagem automática do nó 3
+[01:02:37] [NÓ 5] SEQUENCIADOR atribuiu G004 à mensagem de nó 4: Mensagem automática do nó 4
+[01:02:37] [NÓ 5] DELIVER G004 autor=4: Mensagem automática do nó 4
+[01:02:37] [NÓ 5] SEQUENCIADOR atribuiu G005 à mensagem de nó 5: Mensagem automática do nó 5
+[01:02:37] [NÓ 5] DELIVER G005 autor=5: Mensagem automática do nó 5

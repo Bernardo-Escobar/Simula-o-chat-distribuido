@@ -1,0 +1,14 @@
+[01:01:54] [NÓ 3] Escutando em 127.0.0.1:5003
+[01:01:54] [NÓ 3] Inicializado. Líder esperado=3. Vetor=[0, 0, 0] | nós=3
+[01:01:54] [NÓ 3] BULLY: nó 3 é o coordenador inicial (maior ID ativo no startup); contador global inicia em G000.
+[01:01:54] [NÓ 3] BULLY: nó 3 tornou-se COORDENADOR (maior ID ativo no startup).
+[01:01:56] [NÓ 3] SEQUENCIADOR atribuiu G001 à mensagem de nó 1: Mensagem automática do nó 1
+[01:01:56] [NÓ 3] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:01:56] [NÓ 3] SEQUENCIADOR atribuiu G002 à mensagem de nó 2: Mensagem automática do nó 2
+[01:01:56] [NÓ 3] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:01:56] [NÓ 3] SEQUENCIADOR atribuiu G003 à mensagem de nó 3: Mensagem automática do nó 3
+[01:01:56] [NÓ 3] DELIVER G003 autor=3: Mensagem automática do nó 3
+[01:01:58] [NÓ 3] SNAPSHOT S-1-1788310918-c3ffc0: primeiro MARCADOR recebido de 1.
+[01:01:58] [NÓ 3] SNAPSHOT S-1-1788310918-c3ffc0: parte local concluída.
+[01:02:01] [NÓ 3] SEQUENCIADOR atribuiu G004 à mensagem de nó 1: Mensagem após possível reeleição
+[01:02:01] [NÓ 3] DELIVER G004 autor=1: Mensagem após possível reeleição

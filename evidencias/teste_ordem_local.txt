@@ -1,0 +1,19 @@
+TESTE: ordem local após mensagem global enviada por outro nó
+
+Cenário:
+- 3 nós configurados
+- nó 3 envia: group Teste da ordem local
+- nó 2 executa: status
+
+Resultado observado no nó 2:
+[23:23:25] [NÓ 2] STATUS | líder=3 | vetor=[0, 5, 8]
+[23:23:25] [NÓ 2] Próxima sequência global esperada: 2
+[23:23:25] [NÓ 2] Buffer global pendente: []
+[23:23:25] [NÓ 2] ORDEM LOCAL:
+[23:23:25] [NÓ 2]   L001 ENTREGA_GRUPO: G001 autor=3: Teste da ordem local | V=[0, 4, 7]
+[23:23:25] [NÓ 2] ORDEM GLOBAL:
+[23:23:25] [NÓ 2]   G001 autor=3: Teste da ordem local | Vautor=[0, 0, 6]
+[23:23:25] [NÓ 2] ==================================================================
+[23:23:26] [NÓ 2] Encerrado.
+
+VALIDAÇÃO: OK - a entrega G001 aparece em ORDEM LOCAL como ENTREGA_GRUPO e também em ORDEM GLOBAL.

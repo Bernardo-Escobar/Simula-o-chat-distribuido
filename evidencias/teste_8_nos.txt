@@ -1,0 +1,13 @@
+Iniciando 8 processos independentes...
+
+Resumo das filas de ordem global:
+  nó 1: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 2: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 3: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 4: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 5: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 6: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 7: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  nó 8: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+RESULTADO: OK - todos os nós possuem a MESMA ordem global e o snapshot Chandy-Lamport completo foi validado (S-1-1788310930-ffd228.json).
+Validação concluída por condição: todos entregaram pelo menos 9 mensagens na mesma ordem e snapshot completo foi gerado (S-1-1788310930-ffd228.json).

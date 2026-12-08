@@ -1,0 +1,30 @@
+[01:02:06] [NÓ 1] Escutando em 127.0.0.1:5001
+[01:02:06] [NÓ 1] Inicializado. Líder esperado=8. Vetor=[0, 0, 0, 0, 0, 0, 0, 0] | nós=8
+[01:02:08] [NÓ 1] BULLY: COORDENADOR anunciado = nó 8.
+[01:02:08] [NÓ 1] GRUPO -> sequenciador 8: Mensagem automática do nó 1 | V=[3, 0, 0, 0, 0, 0, 0, 2]
+[01:02:08] [NÓ 1] PRIVADO -> nó 2: Olá privado da demonstração | V=[4, 0, 0, 0, 0, 0, 0, 2]
+[01:02:08] [NÓ 1] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:09] [NÓ 1] DELIVER G002 autor=3: Mensagem automática do nó 3
+[01:02:10] [NÓ 1] DELIVER G003 autor=4: Mensagem automática do nó 4
+[01:02:10] [NÓ 1] DELIVER G004 autor=2: Mensagem automática do nó 2
+[01:02:10] [NÓ 1] DELIVER G005 autor=8: Mensagem automática do nó 8
+[01:02:10] [NÓ 1] DELIVER G006 autor=7: Mensagem automática do nó 7
+[01:02:10] [NÓ 1] DELIVER G007 autor=5: Mensagem automática do nó 5
+[01:02:10] [NÓ 1] SNAPSHOT S-1-1788310930-ffd228: estado local registrado; enviando MARCADORES.
+[01:02:10] [NÓ 1] SNAPSHOT S-1-1788310930-ffd228: parte local concluída.
+[01:02:10] [NÓ 1] SNAPSHOT GLOBAL S-1-1788310930-ffd228 concluído com 8 nós -> S-1-1788310930-ffd228.json
+[01:02:10] [NÓ 1] ==================================================================
+[01:02:10] [NÓ 1] SNAPSHOT GLOBAL - RESUMO | id=S-1-1788310930-ffd228
+[01:02:10] [NÓ 1]   Nó 1: líder=8 | V=[13, 8, 5, 6, 11, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 2: líder=8 | V=[4, 13, 5, 6, 11, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 3: líder=8 | V=[4, 8, 12, 6, 11, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 4: líder=8 | V=[4, 8, 5, 12, 11, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 5: líder=8 | V=[4, 8, 5, 6, 12, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 6: líder=8 | V=[4, 8, 5, 6, 11, 11, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 7: líder=8 | V=[4, 8, 5, 6, 11, 0, 12, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Nó 8: líder=8 | V=[4, 8, 5, 6, 11, 0, 10, 18] | entregues=7 | próxima=G008 | pendentes=[] | em trânsito=0
+[01:02:10] [NÓ 1]   Canais registrados=56 | mensagens em trânsito capturadas=0
+[01:02:10] [NÓ 1] ==================================================================
+[01:02:11] [NÓ 1] DELIVER G008 autor=6: Mensagem automática do nó 6
+[01:02:13] [NÓ 1] GRUPO -> sequenciador 8: Mensagem após possível reeleição | V=[26, 15, 14, 14, 14, 14, 14, 25]
+[01:02:13] [NÓ 1] DELIVER G009 autor=1: Mensagem após possível reeleição

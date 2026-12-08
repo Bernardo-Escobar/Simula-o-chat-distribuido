@@ -1,0 +1,15 @@
+[01:02:07] [NÓ 4] Escutando em 127.0.0.1:5004
+[01:02:07] [NÓ 4] Inicializado. Líder esperado=8. Vetor=[0, 0, 0, 0, 0, 0, 0, 0] | nós=8
+[01:02:08] [NÓ 4] BULLY: COORDENADOR anunciado = nó 8.
+[01:02:08] [NÓ 4] DELIVER G001 autor=1: Mensagem automática do nó 1
+[01:02:09] [NÓ 4] DELIVER G002 autor=3: Mensagem automática do nó 3
+[01:02:10] [NÓ 4] GRUPO -> sequenciador 8: Mensagem automática do nó 4 | V=[3, 0, 5, 6, 0, 0, 0, 7]
+[01:02:10] [NÓ 4] DELIVER G003 autor=4: Mensagem automática do nó 4
+[01:02:10] [NÓ 4] DELIVER G004 autor=2: Mensagem automática do nó 2
+[01:02:10] [NÓ 4] DELIVER G005 autor=8: Mensagem automática do nó 8
+[01:02:10] [NÓ 4] DELIVER G006 autor=7: Mensagem automática do nó 7
+[01:02:10] [NÓ 4] DELIVER G007 autor=5: Mensagem automática do nó 5
+[01:02:10] [NÓ 4] SNAPSHOT S-1-1788310930-ffd228: primeiro MARCADOR recebido de 1.
+[01:02:10] [NÓ 4] SNAPSHOT S-1-1788310930-ffd228: parte local concluída.
+[01:02:11] [NÓ 4] DELIVER G008 autor=6: Mensagem automática do nó 6
+[01:02:13] [NÓ 4] DELIVER G009 autor=1: Mensagem após possível reeleição

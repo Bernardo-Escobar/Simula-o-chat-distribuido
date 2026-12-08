@@ -1,0 +1,36 @@
+[01:02:54] [NÓ 11] Escutando em 127.0.0.1:5011
+[01:02:54] [NÓ 11] Inicializado. Líder esperado=15. Vetor=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] | nós=15
+[01:02:55] [NÓ 11] BULLY: COORDENADOR anunciado = nó 15.
+[01:02:55] [NÓ 11] DELIVER G001 autor=5: Mensagem automática do nó 5
+[01:02:55] [NÓ 11] DELIVER G002 autor=2: Mensagem automática do nó 2
+[01:02:55] [NÓ 11] DELIVER G003 autor=10: Mensagem automática do nó 10
+[01:02:55] [NÓ 11] DELIVER G004 autor=1: Mensagem automática do nó 1
+[01:02:55] [NÓ 11] DELIVER G005 autor=4: Mensagem automática do nó 4
+[01:02:55] [NÓ 11] DELIVER G006 autor=8: Mensagem automática do nó 8
+[01:02:55] [NÓ 11] DELIVER G007 autor=7: Mensagem automática do nó 7
+[01:02:56] [NÓ 11] DELIVER G008 autor=14: Mensagem automática do nó 14
+[01:02:56] [NÓ 11] DELIVER G009 autor=3: Mensagem automática do nó 3
+[01:02:56] [NÓ 11] DELIVER G010 autor=15: Mensagem automática do nó 15
+[01:02:57] [NÓ 11] DELIVER G011 autor=9: Mensagem automática do nó 9
+[01:02:57] [NÓ 11] GRUPO -> sequenciador 15: Mensagem automática do nó 11 | V=[6, 1, 12, 7, 1, 0, 10, 8, 15, 1, 16, 0, 0, 11, 26]
+[01:02:57] [NÓ 11] DELIVER G012 autor=11: Mensagem automática do nó 11
+[01:02:57] [NÓ 11] DELIVER G013 autor=6: Mensagem automática do nó 6
+[01:02:57] [NÓ 11] DELIVER G014 autor=12: Mensagem automática do nó 12
+[01:02:57] [NÓ 11] DELIVER G015 autor=13: Mensagem automática do nó 13
+[01:03:00] [NÓ 11] Timeout do líder 15. Disparando Bully.
+[01:03:00] [NÓ 11] BULLY: ELEIÇÃO -> IDs maiores [12, 13, 14, 15]
+[01:03:00] [NÓ 11] BULLY: OK recebido do nó 13.
+[01:03:00] [NÓ 11] BULLY: OK recebido do nó 12.
+[01:03:00] [NÓ 11] BULLY: OK recebido do nó 14.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 5; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 2; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 3; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 7; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 4; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 6; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 10; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 8; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 9; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: OK -> nó 1; iniciando minha eleição.
+[01:03:00] [NÓ 11] BULLY: COORDENADOR anunciado = nó 14.
+[01:03:00] [NÓ 11] DELIVER G016 autor=1: Mensagem após possível reeleição
